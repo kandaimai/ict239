@@ -1,0 +1,9 @@
+{% for pokemon in pokemon_list %}
+    <div>
+        <h2>{{ pokemon.name }}</h2>
+        <p>Type 1: {{ pokemon.type1 }}</p>
+        {% if pokemon.type2 %}
+            <p>Type 2: {{ pokemon.type2 }}</p>
+        {% endif %}
+    </div>
+{% endfor %}
