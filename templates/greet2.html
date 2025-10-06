@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greet a Pokémon</title>
+  <!-- Bootstrap 5 CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+</head>
+<body class="bg-light d-flex justify-content-center align-items-center vh-100">
+  <div class="container text-center">
+    <h1 class="mb-4">Pokémon Greeter</h1>
+    <form action="/greetForm" method="post" class="p-4 border rounded bg-white shadow-sm mx-auto" style="max-width: 400px;">
+      <div class="mb-3">
+        <label for="friend" class="form-label fw-bold">Greet a Pokémon!</label>
+        <input 
+          type="text"
+          name="pokemon" 
+          id="friend" 
+          class="form-control" 
+          placeholder="Enter your Pokémon's name" 
+          required
+        >
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Say Hello</button>
+    </form>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
